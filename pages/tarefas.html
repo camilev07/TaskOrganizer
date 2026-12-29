@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas tarefas | TaskOrganizer</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app">
+    
+    <aside class="sidebar">
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html" class="menu-link">Início</a></li>
+                <li><a href="pages/tarefas.html" class="menu-link ativo">Minhas tarefas</a></li>
+                <li><a href="pages/calendario.html" class="menu-link">Calendário</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="conteudo">
+        
+    </div>
+
+        <header class="cabecalho">
+            <h1>TaskOrganizer</h1>
+            
+            <div class="busca">
+                <label for="busca">Pesquisar tarefas:</label>
+                <input type="search" id="busca" placeholder="Pesquisar tarefas">
+            </div>
+        </header>
+        <main class="principal principal-tarefas">
+                <section class="nova-tarefa">
+                    <h2>Nova tarefa</h2>
+                    <form id="form-tarefa">
+                        <div class="campo">
+                            <label for="titulo">Título:</label>
+                            <input type="text" id="titulo" name="titulo" required>
+                        </div>
+                        <div class="campo">
+                            <label for="descricao">Descrição:</label>
+                            <textarea id="descricao" name="descricao"></textarea>
+                        </div>
+                        <div class="campo">
+                            <label for="prioridade">Prioridade:</label>
+                            <select id="prioridade" name="prioridade">
+                                <option value="baixa">Baixa</option>
+                                <option value="media">Média</option>
+                                <option value="alta">Alta</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="categoria">Categoria:</label>
+                            <select id="categoria" name="categoria">
+                                <option value="trabalho">Trabalho</option>
+                                <option value="estudos">Estudos</option>
+                                <option value="pessoal">Pessoal</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="vencimento">Vencimento:</label>
+                            <input type="date" id="vencimento" name="vencimento">
+                        </div>
+                        <button type="submit" class="botao">Adicionar tarefa</button>
+                    </form>
+                </section>
+                <section class="tarefas">
+                    <h2>Tarefas</h2>
+                    <div class="lista-tarefas" id="lista-tarefas">
+                        <!-- Aqui serão inseridas as tarefas via JavaScript -->
+                    </div>
+                </section>
+        </main>
+    </div>
+</body>
+</html>
+
+
+

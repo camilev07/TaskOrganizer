@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskOrganizer -- Suas tarefas mais organizadas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+    <aside class="sidebar">
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html" class="menu-link ativo">Início</a></li>
+                <li><a href="pages/tarefas.html" class="menu-link">Minhas tarefas</a></li>
+                <li><a href="pages/calendario.html" class="menu-link">Calendário</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="conteudo">
+
+        <header class="cabecalho">
+            <h1>TaskOrganizer</h1>
+            
+            <div class="busca">
+                <label for="busca">Pesquisar tarefas:</label>
+                <input type="search" id="busca" placeholder="Pesquisar tarefas">
+            </div>
+        </header>
+
+        <main class="principal">
+            <section class="indicadores">
+                <h2>Resumo</h2>
+                <article class="card-indicador">
+                    <p>Total de tarefas</p>
+                    <strong id="total">5</strong>
+                </article>
+                <article class="card-indicador">
+                    <p>Tarefas pendentes</p>
+                    <strong id="pendentes">3</strong>
+                </article>
+                <article class="card-indicador">
+                    <p>Tarefas concluídas</p>
+                    <strong id="concluidas">2</strong>
+                </article>
+            </section>
+            <section class="proximas">
+                <h2>Próximas tarefas</h2>
+                <article class="card-tarefa">
+                    <h3>Tarefa 1</h3>
+                    <span class="etiqueta prioridade-alta">Alta</span>
+                    <time datetime="2024-06-15">15/06/2024</time>
+                </article>
+                <article class="card-tarefa">
+                    <h3>Tarefa 2</h3>
+                    <span class="etiqueta prioridade-media">Média</span>
+                    <time datetime="2024-06-20">20/06/2024</time>
+                </article>
+                <article class="card-tarefa">
+                    <h3>Tarefa 3</h3>
+                    <span class="etiqueta prioridade-baixa">Baixa</span>
+                    <time datetime="2024-06-25">25/06/2024</time>
+                </article>
+                <a href="pages/tarefas.html">Ver todas</a>
+            </section>
+        </main>
+    </div>
+</div>  
+</body>
+</html>
